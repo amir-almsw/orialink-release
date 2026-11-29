@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Orialink</title>
         <item>
-            <title>1.7.2</title>
-            <pubDate>Thu, 19 Nov 2026 15:43:15 +0100</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+            <title>1.7.3</title>
+            <pubDate>Sun, 29 Nov 2026 17:39:37 +0100</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="fn7GcNdUAh8UHB/+Okbv7srTW+d6irl/CM6yqO2+G+tFRefxVfBLrnCfJhgX4zCSvdaEeoBO3tFzmlZdolnQBg==" sparkle:length="942">https://raw.githubusercontent.com/amir-almsw/orialink-release/main/Orialink-1.7.2.md</sparkle:releaseNotesLink>
-            <enclosure url="https://api.github.com/repos/amir-almsw/orialink-artifacts/releases/assets/768049675" length="20192642" type="application/octet-stream" sparkle:edSignature="IB8L5DpdqOY8RJpRHHuaa3Q647t87NXdUYNjPELF0Bdx/bdw9p+HoRuxq6W10M9eH6KuGdy16IP/JdApZUg6Bw=="></enclosure>
+            <sparkle:releaseNotesLink sparkle:edSignature="Vv3nifFA8GiRtZpa7yAOrw+s9S2UJ2dJO3cb66wXU0S8AyCXfm0Xwv/2aohg9BwIdceSp9yjMcpfop3rPR76Cg==" sparkle:length="942">https://raw.githubusercontent.com/amir-almsw/orialink-release/main/Orialink-1.7.3.md</sparkle:releaseNotesLink>
+            <enclosure url="https://api.github.com/repos/amir-almsw/orialink-artifacts/releases/assets/809083978" length="20287871" type="application/octet-stream" sparkle:edSignature="2uy7TZIGPEcIRfEx2onaNoiflZSXNHlcBqjqViL6KGISQuDSsJAnjbMgNf+O6DcwQK6KP/J+ecz3mBmdna8HDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x8qME8W2Pp00lz1p7cPzwl/tFS/G+gIdjkNFoqoDX+Bho/02RS8O2j0F5tc93VnpGgtMepa/IApSzo4YaZi6AQ==
+edSignature: qsB04F+rU2XyZIe/B2YenjQ366ZUgxAJ0ejAUQ49mi/cw3JRiP1VbDUywD7BlIaE2LYYqhsWhrhLOQuPBGlDBQ==
 length: 1408
 -->
